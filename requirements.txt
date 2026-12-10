@@ -1,0 +1,4 @@
+streamlit==X.X.X
+scikit-learn==X.X.X
+pandas==X.X.X
+numpy==X.X.X
